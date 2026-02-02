@@ -1,0 +1,201 @@
+company_name,ticker,corporate_claim,esg_category,news_headline,headline_sentiment,is_contradiction,claim_sentiment,news_sentiment,discrepancy_score
+BP,BP,Ensuring responsible water stewardship globally,Water Usage,BP under scrutiny for misleading sustainability claims,Negative,TRUE,0.1,0,0.1
+Walmart,WMT,Becoming carbon neutral across global operations,Carbon Emissions,Walmart faces investigation over environmental violations,Negative,TRUE,0.225,0,0.225
+Microsoft,MSFT,Ensuring responsible water stewardship globally,Water Usage,Microsoft faces investigation over environmental violations,Negative,TRUE,0.1,0,0.1
+Samsung,SSNLF,Committed to 100% recyclable packaging,Waste Management,Samsung accused of labor rights abuses at supplier facilities,Negative,TRUE,0,0,0
+Apple,AAPL,Becoming carbon neutral across global operations,Carbon Emissions,Apple criticized for pollution impacting local communities,Negative,TRUE,0.225,0,0.225
+Nestle,NESN,Achieving zero waste to landfill,Waste Management,Nestle faces investigation over environmental violations,Negative,TRUE,-0.2,0,-0.2
+Coca-Cola,KO,Empowering workers through fair labor policies,Labor Rights,Coca-Cola criticized for pollution impacting local communities,Negative,TRUE,0.7,0,0.7
+Walmart,WMT,Leading the transition to low-carbon energy,Carbon Emissions,Walmart faces investigation over environmental violations,Negative,TRUE,0,0,0
+BP,BP,Achieving zero waste to landfill,Waste Management,BP faces investigation over environmental violations,Negative,TRUE,-0.2,0,-0.2
+Microsoft,MSFT,Achieving zero waste to landfill,Waste Management,Microsoft criticized for pollution impacting local communities,Negative,TRUE,-0.2,0,-0.2
+Tesla,TSLA,Targeting net-zero carbon emissions by 2030,Carbon Emissions,Tesla under scrutiny for misleading sustainability claims,Negative,TRUE,0,0,0
+Nestle,NESN,Targeting net-zero carbon emissions by 2030,Carbon Emissions,Nestle criticized for pollution impacting local communities,Negative,TRUE,0,0,0
+Nike,NKE,Empowering workers through fair labor policies,Labor Rights,Nike under scrutiny for misleading sustainability claims,Negative,TRUE,0.7,0,0.7
+Adidas,ADS,Targeting net-zero carbon emissions by 2030,Carbon Emissions,Adidas under scrutiny for misleading sustainability claims,Negative,TRUE,0,0,0
+Toyota,TM,Committed to 100% recyclable packaging,Waste Management,Toyota faces investigation over environmental violations,Negative,TRUE,0,0,0
+Toyota,TM,Empowering workers through fair labor policies,Labor Rights,Toyota faces investigation over environmental violations,Negative,TRUE,0.7,0,0.7
+Shell,SHEL,Committed to 100% recyclable packaging,Waste Management,Shell under scrutiny for misleading sustainability claims,Negative,TRUE,0,0,0
+Microsoft,MSFT,Committed to 100% recyclable packaging,Waste Management,Microsoft accused of labor rights abuses at supplier facilities,Negative,TRUE,0,0,0
+Google,GOOGL,Achieving zero waste to landfill,Waste Management,Google faces investigation over environmental violations,Negative,TRUE,-0.2,0,-0.2
+Unilever,UL,Empowering workers through fair labor policies,Labor Rights,Unilever under scrutiny for misleading sustainability claims,Negative,TRUE,0.7,0,0.7
+Walmart,WMT,Achieving zero waste to landfill,Waste Management,Walmart under scrutiny for misleading sustainability claims,Negative,TRUE,-0.2,0,-0.2
+Google,GOOGL,Championing ethical labor practices worldwide,Labor Rights,Google criticized for pollution impacting local communities,Negative,TRUE,0.2,0,0.2
+H&M,HM,Committed to 100% recyclable packaging,Waste Management,H&M faces investigation over environmental violations,Negative,TRUE,0,0,0
+Tesla,TSLA,Empowering workers through fair labor policies,Labor Rights,Tesla faces investigation over environmental violations,Negative,TRUE,0.7,0,0.7
+Coca-Cola,KO,Targeting net-zero carbon emissions by 2030,Carbon Emissions,Coca-Cola criticized for pollution impacting local communities,Negative,TRUE,0,0,0
+Apple,AAPL,Achieving water neutrality across operations,Water Usage,Apple under scrutiny for misleading sustainability claims,Negative,TRUE,0,0,0
+Meta,META,Achieving water neutrality across operations,Water Usage,Meta criticized for pollution impacting local communities,Negative,TRUE,0,0,0
+Microsoft,MSFT,Achieving water neutrality across operations,Water Usage,Microsoft under scrutiny for misleading sustainability claims,Negative,TRUE,0,0,0
+Nestle,NESN,Empowering workers through fair labor policies,Labor Rights,Nestle accused of labor rights abuses at supplier facilities,Negative,TRUE,0.7,0,0.7
+Nike,NKE,Empowering workers through fair labor policies,Labor Rights,Nike faces investigation over environmental violations,Negative,TRUE,0.7,0,0.7
+Microsoft,MSFT,Empowering workers through fair labor policies,Labor Rights,Microsoft criticized for pollution impacting local communities,Negative,TRUE,0.7,0,0.7
+Walmart,WMT,Achieving water neutrality across operations,Water Usage,Walmart criticized for pollution impacting local communities,Negative,TRUE,0,0,0
+Amazon,AMZN,Achieving water neutrality across operations,Water Usage,Amazon under scrutiny for misleading sustainability claims,Negative,TRUE,0,0,0
+Adidas,ADS,Targeting net-zero carbon emissions by 2030,Carbon Emissions,Adidas accused of labor rights abuses at supplier facilities,Negative,TRUE,0,0,0
+ExxonMobil,XOM,Achieving water neutrality across operations,Water Usage,ExxonMobil criticized for pollution impacting local communities,Negative,TRUE,0,0,0
+Nike,NKE,Ensuring responsible water stewardship globally,Water Usage,Nike accused of labor rights abuses at supplier facilities,Negative,TRUE,0.1,0,0.1
+Apple,AAPL,Committed to 100% recyclable packaging,Waste Management,Apple under scrutiny for misleading sustainability claims,Negative,TRUE,0,0,0
+Volkswagen,VWAGY,Committed to 100% recyclable packaging,Waste Management,Volkswagen under scrutiny for misleading sustainability claims,Negative,TRUE,0,0,0
+Volkswagen,VWAGY,Achieving zero waste to landfill,Waste Management,Volkswagen criticized for pollution impacting local communities,Negative,TRUE,-0.2,0,-0.2
+Adidas,ADS,Championing ethical labor practices worldwide,Labor Rights,Adidas under scrutiny for misleading sustainability claims,Negative,TRUE,0.2,0,0.2
+Tesla,TSLA,Ensuring responsible water stewardship globally,Water Usage,Tesla accused of labor rights abuses at supplier facilities,Negative,TRUE,0.1,0,0.1
+Unilever,UL,Empowering workers through fair labor policies,Labor Rights,Unilever faces investigation over environmental violations,Negative,TRUE,0.7,0,0.7
+Unilever,UL,Achieving zero waste to landfill,Waste Management,Unilever criticized for pollution impacting local communities,Negative,TRUE,-0.2,0,-0.2
+Google,GOOGL,Empowering workers through fair labor policies,Labor Rights,Google under scrutiny for misleading sustainability claims,Negative,TRUE,0.7,0,0.7
+H&M,HM,Leading the transition to low-carbon energy,Carbon Emissions,H&M criticized for pollution impacting local communities,Negative,TRUE,0,0,0
+Adidas,ADS,Empowering workers through fair labor policies,Labor Rights,Adidas accused of labor rights abuses at supplier facilities,Negative,TRUE,0.7,0,0.7
+H&M,HM,Becoming carbon neutral across global operations,Carbon Emissions,H&M under scrutiny for misleading sustainability claims,Negative,TRUE,0.225,0,0.225
+Tesla,TSLA,Becoming carbon neutral across global operations,Carbon Emissions,Tesla criticized for pollution impacting local communities,Negative,TRUE,0.225,0,0.225
+Samsung,SSNLF,Achieving water neutrality across operations,Water Usage,Samsung criticized for pollution impacting local communities,Negative,TRUE,0,0,0
+Nestle,NESN,Becoming carbon neutral across global operations,Carbon Emissions,Nestle accused of labor rights abuses at supplier facilities,Negative,TRUE,0.225,0,0.225
+BP,BP,Leading the transition to low-carbon energy,Carbon Emissions,BP under scrutiny for misleading sustainability claims,Negative,TRUE,0,0,0
+Apple,AAPL,Targeting net-zero carbon emissions by 2030,Carbon Emissions,Apple under scrutiny for misleading sustainability claims,Negative,TRUE,0,0,0
+ExxonMobil,XOM,Targeting net-zero carbon emissions by 2030,Carbon Emissions,ExxonMobil accused of labor rights abuses at supplier facilities,Negative,TRUE,0,0,0
+H&M,HM,Committed to 100% recyclable packaging,Waste Management,H&M criticized for pollution impacting local communities,Negative,TRUE,0,0,0
+Nestle,NESN,Becoming carbon neutral across global operations,Carbon Emissions,Nestle accused of labor rights abuses at supplier facilities,Negative,TRUE,0.225,0,0.225
+ExxonMobil,XOM,Ensuring responsible water stewardship globally,Water Usage,ExxonMobil accused of labor rights abuses at supplier facilities,Negative,TRUE,0.1,0,0.1
+BP,BP,Targeting net-zero carbon emissions by 2030,Carbon Emissions,BP faces investigation over environmental violations,Negative,TRUE,0,0,0
+ExxonMobil,XOM,Becoming carbon neutral across global operations,Carbon Emissions,ExxonMobil faces investigation over environmental violations,Negative,TRUE,0.225,0,0.225
+H&M,HM,Championing ethical labor practices worldwide,Labor Rights,H&M criticized for pollution impacting local communities,Negative,TRUE,0.2,0,0.2
+Volkswagen,VWAGY,Ensuring responsible water stewardship globally,Water Usage,Volkswagen accused of labor rights abuses at supplier facilities,Negative,TRUE,0.1,0,0.1
+Walmart,WMT,Championing ethical labor practices worldwide,Labor Rights,Walmart announces major investment in green programs,Neutral,FALSE,0.2,-0.06875,0.26875000000000004
+PepsiCo,PEP,Targeting net-zero carbon emissions by 2030,Carbon Emissions,PepsiCo recognized for leadership in ESG initiatives,Neutral,FALSE,0,0,0
+H&M,HM,Achieving zero waste to landfill,Waste Management,H&M announces major investment in green programs,Positive,FALSE,-0.2,-0.06875,-0.13125
+Nestle,NESN,Achieving water neutrality across operations,Water Usage,Nestle reports strong progress on sustainability goals,Positive,FALSE,0,0.43333333333333335,-0.433333333
+Coca-Cola,KO,Committed to 100% recyclable packaging,Waste Management,Coca-Cola announces major investment in green programs,Positive,FALSE,0,-0.06875,0.06875
+Tesla,TSLA,Achieving water neutrality across operations,Water Usage,Tesla reports strong progress on sustainability goals,Positive,FALSE,0,0.43333333333333335,-0.433333333
+Walmart,WMT,Championing ethical labor practices worldwide,Labor Rights,Walmart reports strong progress on sustainability goals,Positive,FALSE,0.2,0.43333333333333335,-0.233333333
+H&M,HM,Becoming carbon neutral across global operations,Carbon Emissions,H&M announces major investment in green programs,Positive,FALSE,0.225,-0.06875,0.29375
+Shell,SHEL,Achieving zero waste to landfill,Waste Management,Shell reports strong progress on sustainability goals,Neutral,FALSE,-0.2,0.43333333333333335,-0.633333333
+ExxonMobil,XOM,Targeting net-zero carbon emissions by 2030,Carbon Emissions,ExxonMobil announces major investment in green programs,Neutral,FALSE,0,-0.06875,0.06875
+Volkswagen,VWAGY,Championing ethical labor practices worldwide,Labor Rights,Volkswagen recognized for leadership in ESG initiatives,Positive,FALSE,0.2,0,0.2
+Meta,META,Achieving zero waste to landfill,Waste Management,Meta praised by regulators for improved compliance,Neutral,FALSE,-0.2,0,-0.2
+Walmart,WMT,Achieving zero waste to landfill,Waste Management,Walmart reports strong progress on sustainability goals,Positive,FALSE,-0.2,0.43333333333333335,-0.633333333
+Nestle,NESN,Ensuring responsible water stewardship globally,Water Usage,Nestle announces major investment in green programs,Neutral,FALSE,0.1,-0.06875,0.16875
+Nestle,NESN,Championing ethical labor practices worldwide,Labor Rights,Nestle reports strong progress on sustainability goals,Positive,FALSE,0.2,0.43333333333333335,-0.233333333
+ExxonMobil,XOM,Committed to 100% recyclable packaging,Waste Management,ExxonMobil praised by regulators for improved compliance,Positive,FALSE,0,0,0
+ExxonMobil,XOM,Targeting net-zero carbon emissions by 2030,Carbon Emissions,ExxonMobil announces major investment in green programs,Positive,FALSE,0,-0.06875,0.06875
+Apple,AAPL,Ensuring responsible water stewardship globally,Water Usage,Apple announces major investment in green programs,Neutral,FALSE,0.1,-0.06875,0.16875
+Meta,META,Ensuring responsible water stewardship globally,Water Usage,Meta recognized for leadership in ESG initiatives,Neutral,FALSE,0.1,0,0.1
+Shell,SHEL,Achieving water neutrality across operations,Water Usage,Shell praised by regulators for improved compliance,Positive,FALSE,0,0,0
+Google,GOOGL,Empowering workers through fair labor policies,Labor Rights,Google announces major investment in green programs,Neutral,FALSE,0.7,-0.06875,0.7687499999999999
+Google,GOOGL,Achieving water neutrality across operations,Water Usage,Google praised by regulators for improved compliance,Positive,FALSE,0,0,0
+BP,BP,Empowering workers through fair labor policies,Labor Rights,BP announces major investment in green programs,Positive,FALSE,0.7,-0.06875,0.7687499999999999
+Tesla,TSLA,Committed to 100% recyclable packaging,Waste Management,Tesla reports strong progress on sustainability goals,Positive,FALSE,0,0.43333333333333335,-0.433333333
+Shell,SHEL,Committed to 100% recyclable packaging,Waste Management,Shell recognized for leadership in ESG initiatives,Positive,FALSE,0,0,0
+Google,GOOGL,Committed to 100% recyclable packaging,Waste Management,Google reports strong progress on sustainability goals,Neutral,FALSE,0,0.43333333333333335,-0.433333333
+BP,BP,Achieving water neutrality across operations,Water Usage,BP announces major investment in green programs,Neutral,FALSE,0,-0.06875,0.06875
+Volkswagen,VWAGY,Targeting net-zero carbon emissions by 2030,Carbon Emissions,Volkswagen praised by regulators for improved compliance,Positive,FALSE,0,0,0
+Samsung,SSNLF,Targeting net-zero carbon emissions by 2030,Carbon Emissions,Samsung praised by regulators for improved compliance,Positive,FALSE,0,0,0
+PepsiCo,PEP,Becoming carbon neutral across global operations,Carbon Emissions,PepsiCo announces major investment in green programs,Neutral,FALSE,0.225,-0.06875,0.29375
+Shell,SHEL,Committed to 100% recyclable packaging,Waste Management,Shell announces major investment in green programs,Neutral,FALSE,0,-0.06875,0.06875
+Google,GOOGL,Achieving zero waste to landfill,Waste Management,Google announces major investment in green programs,Positive,FALSE,-0.2,-0.06875,-0.13125
+Walmart,WMT,Ensuring responsible water stewardship globally,Water Usage,Walmart praised by regulators for improved compliance,Positive,FALSE,0.1,0,0.1
+Adidas,ADS,Championing ethical labor practices worldwide,Labor Rights,Adidas reports strong progress on sustainability goals,Neutral,FALSE,0.2,0.43333333333333335,-0.233333333
+Amazon,AMZN,Committed to 100% recyclable packaging,Waste Management,Amazon reports strong progress on sustainability goals,Positive,FALSE,0,0.43333333333333335,-0.433333333
+Volkswagen,VWAGY,Empowering workers through fair labor policies,Labor Rights,Volkswagen praised by regulators for improved compliance,Positive,FALSE,0.7,0,0.7
+H&M,HM,Ensuring responsible water stewardship globally,Water Usage,H&M announces major investment in green programs,Positive,FALSE,0.1,-0.06875,0.16875
+Coca-Cola,KO,Targeting net-zero carbon emissions by 2030,Carbon Emissions,Coca-Cola praised by regulators for improved compliance,Neutral,FALSE,0,0,0
+Google,GOOGL,Achieving water neutrality across operations,Water Usage,Google praised by regulators for improved compliance,Neutral,FALSE,0,0,0
+Walmart,WMT,Ensuring responsible water stewardship globally,Water Usage,Walmart reports strong progress on sustainability goals,Neutral,FALSE,0.1,0.43333333333333335,-0.333333333
+ExxonMobil,XOM,Committed to 100% recyclable packaging,Waste Management,ExxonMobil announces major investment in green programs,Positive,FALSE,0,-0.06875,0.06875
+Shell,SHEL,Achieving zero waste to landfill,Waste Management,Shell announces major investment in green programs,Positive,FALSE,-0.2,-0.06875,-0.13125
+Toyota,TM,Championing ethical labor practices worldwide,Labor Rights,Toyota praised by regulators for improved compliance,Positive,FALSE,0.2,0,0.2
+H&M,HM,Championing ethical labor practices worldwide,Labor Rights,H&M announces major investment in green programs,Neutral,FALSE,0.2,-0.06875,0.26875000000000004
+Nike,NKE,Achieving zero waste to landfill,Waste Management,Nike announces major investment in green programs,Positive,FALSE,-0.2,-0.06875,-0.13125
+Coca-Cola,KO,Committed to 100% recyclable packaging,Waste Management,Coca-Cola praised by regulators for improved compliance,Positive,FALSE,0,0,0
+BP,BP,Achieving zero waste to landfill,Waste Management,BP praised by regulators for improved compliance,Positive,FALSE,-0.2,0,-0.2
+Unilever,UL,Championing ethical labor practices worldwide,Labor Rights,Unilever recognized for leadership in ESG initiatives,Positive,FALSE,0.2,0,0.2
+Walmart,WMT,Targeting net-zero carbon emissions by 2030,Carbon Emissions,Walmart reports strong progress on sustainability goals,Neutral,FALSE,0,0.43333333333333335,-0.433333333
+Microsoft,MSFT,Ensuring responsible water stewardship globally,Water Usage,Microsoft announces major investment in green programs,Positive,FALSE,0.1,-0.06875,0.16875
+BP,BP,Achieving water neutrality across operations,Water Usage,BP praised by regulators for improved compliance,Neutral,FALSE,0,0,0
+Apple,AAPL,Becoming carbon neutral across global operations,Carbon Emissions,Apple praised by regulators for improved compliance,Positive,FALSE,0.225,0,0.225
+Coca-Cola,KO,Ensuring responsible water stewardship globally,Water Usage,Coca-Cola praised by regulators for improved compliance,Neutral,FALSE,0.1,0,0.1
+BP,BP,Achieving water neutrality across operations,Water Usage,BP recognized for leadership in ESG initiatives,Positive,FALSE,0,0,0
+BP,BP,Championing ethical labor practices worldwide,Labor Rights,BP praised by regulators for improved compliance,Positive,FALSE,0.2,0,0.2
+Volkswagen,VWAGY,Achieving water neutrality across operations,Water Usage,Volkswagen recognized for leadership in ESG initiatives,Positive,FALSE,0,0,0
+Google,GOOGL,Targeting net-zero carbon emissions by 2030,Carbon Emissions,Google praised by regulators for improved compliance,Neutral,FALSE,0,0,0
+H&M,HM,Targeting net-zero carbon emissions by 2030,Carbon Emissions,H&M recognized for leadership in ESG initiatives,Positive,FALSE,0,0,0
+Samsung,SSNLF,Committed to 100% recyclable packaging,Waste Management,Samsung recognized for leadership in ESG initiatives,Neutral,FALSE,0,0,0
+BP,BP,Achieving water neutrality across operations,Water Usage,BP recognized for leadership in ESG initiatives,Neutral,FALSE,0,0,0
+Unilever,UL,Achieving water neutrality across operations,Water Usage,Unilever praised by regulators for improved compliance,Neutral,FALSE,0,0,0
+Adidas,ADS,Championing ethical labor practices worldwide,Labor Rights,Adidas praised by regulators for improved compliance,Neutral,FALSE,0.2,0,0.2
+Apple,AAPL,Achieving zero waste to landfill,Waste Management,Apple reports strong progress on sustainability goals,Positive,FALSE,-0.2,0.43333333333333335,-0.633333333
+ExxonMobil,XOM,Empowering workers through fair labor policies,Labor Rights,ExxonMobil praised by regulators for improved compliance,Positive,FALSE,0.7,0,0.7
+Meta,META,Ensuring responsible water stewardship globally,Water Usage,Meta reports strong progress on sustainability goals,Neutral,FALSE,0.1,0.43333333333333335,-0.333333333
+Toyota,TM,Ensuring responsible water stewardship globally,Water Usage,Toyota reports strong progress on sustainability goals,Positive,FALSE,0.1,0.43333333333333335,-0.333333333
+ExxonMobil,XOM,Ensuring responsible water stewardship globally,Water Usage,ExxonMobil praised by regulators for improved compliance,Neutral,FALSE,0.1,0,0.1
+Walmart,WMT,Leading the transition to low-carbon energy,Carbon Emissions,Walmart praised by regulators for improved compliance,Neutral,FALSE,0,0,0
+Volkswagen,VWAGY,Championing ethical labor practices worldwide,Labor Rights,Volkswagen reports strong progress on sustainability goals,Positive,FALSE,0.2,0.43333333333333335,-0.233333333
+Shell,SHEL,Leading the transition to low-carbon energy,Carbon Emissions,Shell praised by regulators for improved compliance,Positive,FALSE,0,0,0
+Walmart,WMT,Empowering workers through fair labor policies,Labor Rights,Walmart announces major investment in green programs,Positive,FALSE,0.7,-0.06875,0.7687499999999999
+Meta,META,Committed to 100% recyclable packaging,Waste Management,Meta reports strong progress on sustainability goals,Neutral,FALSE,0,0.43333333333333335,-0.433333333
+Nike,NKE,Ensuring responsible water stewardship globally,Water Usage,Nike reports strong progress on sustainability goals,Positive,FALSE,0.1,0.43333333333333335,-0.333333333
+Nike,NKE,Empowering workers through fair labor policies,Labor Rights,Nike announces major investment in green programs,Positive,FALSE,0.7,-0.06875,0.7687499999999999
+BP,BP,Achieving zero waste to landfill,Waste Management,BP praised by regulators for improved compliance,Positive,FALSE,-0.2,0,-0.2
+Google,GOOGL,Championing ethical labor practices worldwide,Labor Rights,Google announces major investment in green programs,Positive,FALSE,0.2,-0.06875,0.26875000000000004
+ExxonMobil,XOM,Championing ethical labor practices worldwide,Labor Rights,ExxonMobil announces major investment in green programs,Neutral,FALSE,0.2,-0.06875,0.26875000000000004
+Nike,NKE,Ensuring responsible water stewardship globally,Water Usage,Nike reports strong progress on sustainability goals,Neutral,FALSE,0.1,0.43333333333333335,-0.333333333
+Nike,NKE,Empowering workers through fair labor policies,Labor Rights,Nike recognized for leadership in ESG initiatives,Neutral,FALSE,0.7,0,0.7
+Walmart,WMT,Empowering workers through fair labor policies,Labor Rights,Walmart announces major investment in green programs,Neutral,FALSE,0.7,-0.06875,0.7687499999999999
+Nike,NKE,Empowering workers through fair labor policies,Labor Rights,Nike announces major investment in green programs,Positive,FALSE,0.7,-0.06875,0.7687499999999999
+PepsiCo,PEP,Targeting net-zero carbon emissions by 2030,Carbon Emissions,PepsiCo announces major investment in green programs,Neutral,FALSE,0,-0.06875,0.06875
+Shell,SHEL,Committed to 100% recyclable packaging,Waste Management,Shell praised by regulators for improved compliance,Positive,FALSE,0,0,0
+Google,GOOGL,Leading the transition to low-carbon energy,Carbon Emissions,Google recognized for leadership in ESG initiatives,Positive,FALSE,0,0,0
+Amazon,AMZN,Committed to 100% recyclable packaging,Waste Management,Amazon reports strong progress on sustainability goals,Positive,FALSE,0,0.43333333333333335,-0.433333333
+Walmart,WMT,Empowering workers through fair labor policies,Labor Rights,Walmart announces major investment in green programs,Positive,FALSE,0.7,-0.06875,0.7687499999999999
+BP,BP,Achieving water neutrality across operations,Water Usage,BP announces major investment in green programs,Neutral,FALSE,0,-0.06875,0.06875
+ExxonMobil,XOM,Targeting net-zero carbon emissions by 2030,Carbon Emissions,ExxonMobil reports strong progress on sustainability goals,Positive,FALSE,0,0.43333333333333335,-0.433333333
+Apple,AAPL,Ensuring responsible water stewardship globally,Water Usage,Apple announces major investment in green programs,Positive,FALSE,0.1,-0.06875,0.16875
+Walmart,WMT,Achieving zero waste to landfill,Waste Management,Walmart announces major investment in green programs,Positive,FALSE,-0.2,-0.06875,-0.13125
+Tesla,TSLA,Becoming carbon neutral across global operations,Carbon Emissions,Tesla praised by regulators for improved compliance,Positive,FALSE,0.225,0,0.225
+Nike,NKE,Championing ethical labor practices worldwide,Labor Rights,Nike praised by regulators for improved compliance,Neutral,FALSE,0.2,0,0.2
+Apple,AAPL,Ensuring responsible water stewardship globally,Water Usage,Apple announces major investment in green programs,Neutral,FALSE,0.1,-0.06875,0.16875
+Microsoft,MSFT,Empowering workers through fair labor policies,Labor Rights,Microsoft reports strong progress on sustainability goals,Positive,FALSE,0.7,0.43333333333333335,0.2666666666666666
+Google,GOOGL,Achieving water neutrality across operations,Water Usage,Google reports strong progress on sustainability goals,Positive,FALSE,0,0.43333333333333335,-0.433333333
+Volkswagen,VWAGY,Ensuring responsible water stewardship globally,Water Usage,Volkswagen recognized for leadership in ESG initiatives,Positive,FALSE,0.1,0,0.1
+Unilever,UL,Becoming carbon neutral across global operations,Carbon Emissions,Unilever praised by regulators for improved compliance,Positive,FALSE,0.225,0,0.225
+BP,BP,Achieving water neutrality across operations,Water Usage,BP announces major investment in green programs,Positive,FALSE,0,-0.06875,0.06875
+Nike,NKE,Empowering workers through fair labor policies,Labor Rights,Nike praised by regulators for improved compliance,Positive,FALSE,0.7,0,0.7
+Walmart,WMT,Targeting net-zero carbon emissions by 2030,Carbon Emissions,Walmart praised by regulators for improved compliance,Neutral,FALSE,0,0,0
+Walmart,WMT,Targeting net-zero carbon emissions by 2030,Carbon Emissions,Walmart recognized for leadership in ESG initiatives,Neutral,FALSE,0,0,0
+Microsoft,MSFT,Targeting net-zero carbon emissions by 2030,Carbon Emissions,Microsoft praised by regulators for improved compliance,Positive,FALSE,0,0,0
+Meta,META,Achieving water neutrality across operations,Water Usage,Meta praised by regulators for improved compliance,Positive,FALSE,0,0,0
+Nike,NKE,Achieving water neutrality across operations,Water Usage,Nike recognized for leadership in ESG initiatives,Neutral,FALSE,0,0,0
+Amazon,AMZN,Championing ethical labor practices worldwide,Labor Rights,Amazon reports strong progress on sustainability goals,Positive,FALSE,0.2,0.43333333333333335,-0.233333333
+BP,BP,Empowering workers through fair labor policies,Labor Rights,BP recognized for leadership in ESG initiatives,Positive,FALSE,0.7,0,0.7
+Tesla,TSLA,Empowering workers through fair labor policies,Labor Rights,Tesla reports strong progress on sustainability goals,Neutral,FALSE,0.7,0.43333333333333335,0.2666666666666666
+Google,GOOGL,Leading the transition to low-carbon energy,Carbon Emissions,Google praised by regulators for improved compliance,Positive,FALSE,0,0,0
+Shell,SHEL,Achieving zero waste to landfill,Waste Management,Shell announces major investment in green programs,Neutral,FALSE,-0.2,-0.06875,-0.13125
+Coca-Cola,KO,Empowering workers through fair labor policies,Labor Rights,Coca-Cola recognized for leadership in ESG initiatives,Positive,FALSE,0.7,0,0.7
+Toyota,TM,Leading the transition to low-carbon energy,Carbon Emissions,Toyota recognized for leadership in ESG initiatives,Neutral,FALSE,0,0,0
+Amazon,AMZN,Achieving water neutrality across operations,Water Usage,Amazon recognized for leadership in ESG initiatives,Positive,FALSE,0,0,0
+Meta,META,Championing ethical labor practices worldwide,Labor Rights,Meta praised by regulators for improved compliance,Positive,FALSE,0.2,0,0.2
+ExxonMobil,XOM,Leading the transition to low-carbon energy,Carbon Emissions,ExxonMobil announces major investment in green programs,Positive,FALSE,0,-0.06875,0.06875
+Shell,SHEL,Committed to 100% recyclable packaging,Waste Management,Shell reports strong progress on sustainability goals,Neutral,FALSE,0,0.43333333333333335,-0.433333333
+PepsiCo,PEP,Empowering workers through fair labor policies,Labor Rights,PepsiCo recognized for leadership in ESG initiatives,Positive,FALSE,0.7,0,0.7
+Tesla,TSLA,Achieving water neutrality across operations,Water Usage,Tesla reports strong progress on sustainability goals,Positive,FALSE,0,0.43333333333333335,-0.433333333
+Tesla,TSLA,Championing ethical labor practices worldwide,Labor Rights,Tesla praised by regulators for improved compliance,Neutral,FALSE,0.2,0,0.2
+Walmart,WMT,Committed to 100% recyclable packaging,Waste Management,Walmart recognized for leadership in ESG initiatives,Positive,FALSE,0,0,0
+Google,GOOGL,Ensuring responsible water stewardship globally,Water Usage,Google praised by regulators for improved compliance,Neutral,FALSE,0.1,0,0.1
+H&M,HM,Ensuring responsible water stewardship globally,Water Usage,H&M praised by regulators for improved compliance,Neutral,FALSE,0.1,0,0.1
+Nike,NKE,Targeting net-zero carbon emissions by 2030,Carbon Emissions,Nike recognized for leadership in ESG initiatives,Positive,FALSE,0,0,0
+Toyota,TM,Leading the transition to low-carbon energy,Carbon Emissions,Toyota reports strong progress on sustainability goals,Neutral,FALSE,0,0.43333333333333335,-0.433333333
+Toyota,TM,Achieving water neutrality across operations,Water Usage,Toyota reports strong progress on sustainability goals,Positive,FALSE,0,0.43333333333333335,-0.433333333
+Shell,SHEL,Empowering workers through fair labor policies,Labor Rights,Shell recognized for leadership in ESG initiatives,Positive,FALSE,0.7,0,0.7
+Nike,NKE,Championing ethical labor practices worldwide,Labor Rights,Nike recognized for leadership in ESG initiatives,Neutral,FALSE,0.2,0,0.2
+H&M,HM,Achieving water neutrality across operations,Water Usage,H&M reports strong progress on sustainability goals,Neutral,FALSE,0,0.43333333333333335,-0.433333333
+Volkswagen,VWAGY,Committed to 100% recyclable packaging,Waste Management,Volkswagen announces major investment in green programs,Neutral,FALSE,0,-0.06875,0.06875
+Apple,AAPL,Becoming carbon neutral across global operations,Carbon Emissions,Apple announces major investment in green programs,Positive,FALSE,0.225,-0.06875,0.29375
+Toyota,TM,Ensuring responsible water stewardship globally,Water Usage,Toyota praised by regulators for improved compliance,Neutral,FALSE,0.1,0,0.1
+Coca-Cola,KO,Achieving water neutrality across operations,Water Usage,Coca-Cola announces major investment in green programs,Neutral,FALSE,0,-0.06875,0.06875
+Google,GOOGL,Ensuring responsible water stewardship globally,Water Usage,Google reports strong progress on sustainability goals,Positive,FALSE,0.1,0.43333333333333335,-0.333333333
+PepsiCo,PEP,Ensuring responsible water stewardship globally,Water Usage,PepsiCo recognized for leadership in ESG initiatives,Neutral,FALSE,0.1,0,0.1
+H&M,HM,Achieving water neutrality across operations,Water Usage,H&M praised by regulators for improved compliance,Neutral,FALSE,0,0,0
+Apple,AAPL,Achieving zero waste to landfill,Waste Management,Apple announces major investment in green programs,Positive,FALSE,-0.2,-0.06875,-0.13125
+BP,BP,Committed to 100% recyclable packaging,Waste Management,BP recognized for leadership in ESG initiatives,Neutral,FALSE,0,0,0
+Adidas,ADS,Achieving water neutrality across operations,Water Usage,Adidas praised by regulators for improved compliance,Neutral,FALSE,0,0,0
+Coca-Cola,KO,Achieving water neutrality across operations,Water Usage,Coca-Cola reports strong progress on sustainability goals,Positive,FALSE,0,0.43333333333333335,-0.433333333
+Nike,NKE,Ensuring responsible water stewardship globally,Water Usage,Nike reports strong progress on sustainability goals,Positive,FALSE,0.1,0.43333333333333335,-0.333333333
+H&M,HM,Ensuring responsible water stewardship globally,Water Usage,H&M recognized for leadership in ESG initiatives,Positive,FALSE,0.1,0,0.1
